@@ -1,0 +1,6 @@
+@TestforMemory_HostAddress = http://localhost:44324
+
+GET {{TestforMemory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
